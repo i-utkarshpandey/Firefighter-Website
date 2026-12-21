@@ -1,0 +1,7 @@
+/* Readable and functional without scripting. */
+#motion,#replay,.toggle,.filters,.search,.results,form#enquiry{display:none!important}
+*,*::before,*::after{animation:none!important;transition:none!important}
+.layer{opacity:1!important}.trace{clip-path:none!important}.rail{transform:none!important}
+.clients .container{display:flex;flex-direction:column}.window{width:100%;mask-image:none}
+.clients .film,.film>div{width:100%;min-width:0}.film>div{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));justify-items:center;padding:0;gap:20px 16px}.film>div[aria-hidden]{display:none}
+@media(max-width:1000px){header .container{flex-wrap:wrap;padding-block:8px}#menu{position:static;order:3;width:100%;visibility:visible;clip-path:none;max-height:none;display:flex;flex-wrap:wrap;gap:0 16px;padding:0;border:0}#menu a+a{border:0}}
